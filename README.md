@@ -12,7 +12,7 @@ One sign taped to the door of a haunted server room: warning — the server room
 node main.ts
 ```
 
-Writes the line to `/output/entry.txt` (111 characters, one line, deterministic).
+Writes the line to `/output/entry.txt` (115 characters, one line, deterministic).
 
 ---
 
